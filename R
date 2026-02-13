@@ -1,0 +1,24 @@
+# print the welcome message
+print("Welcome to Python Programming!")
+
+# print name and course
+print("Renad")
+print("Advanced Programming Methods")
+
+student_name = "Renad"
+age = 19
+gpa = 3.75
+subjects = ["Math", "Python", "Physics"]
+student_info = {"id": 764, "year": 2}
+skills = {"Python", "SQL"}
+is_enrolled = True
+graduation_date = None
+
+print(student_name, type(student_name))
+print(age, type(age))
+print(gpa, type(gpa))
+print(subjects, type(subjects))
+print(student_info, type(student_info))
+print(skills, type(skills))
+print(is_enrolled, type(is_enrolled))
+print(graduation_date, type(graduation_date))
